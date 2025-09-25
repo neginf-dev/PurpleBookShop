@@ -1,0 +1,15 @@
+D:\PurpleBookShop\PurpleBookShop-Back\Core\bin\Debug\net8.0\Core.deps.json
+D:\PurpleBookShop\PurpleBookShop-Back\Core\bin\Debug\net8.0\Core.dll
+D:\PurpleBookShop\PurpleBookShop-Back\Core\bin\Debug\net8.0\Core.pdb
+D:\PurpleBookShop\PurpleBookShop-Back\Core\bin\Debug\net8.0\DataAccess.dll
+D:\PurpleBookShop\PurpleBookShop-Back\Core\bin\Debug\net8.0\DataAccess.pdb
+D:\PurpleBookShop\PurpleBookShop-Back\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\PurpleBookShop\PurpleBookShop-Back\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\PurpleBookShop\PurpleBookShop-Back\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\PurpleBookShop\PurpleBookShop-Back\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\PurpleBookShop\PurpleBookShop-Back\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\PurpleBookShop\PurpleBookShop-Back\Core\obj\Debug\net8.0\Core.csproj.Up2Date
+D:\PurpleBookShop\PurpleBookShop-Back\Core\obj\Debug\net8.0\Core.dll
+D:\PurpleBookShop\PurpleBookShop-Back\Core\obj\Debug\net8.0\refint\Core.dll
+D:\PurpleBookShop\PurpleBookShop-Back\Core\obj\Debug\net8.0\Core.pdb
+D:\PurpleBookShop\PurpleBookShop-Back\Core\obj\Debug\net8.0\ref\Core.dll
