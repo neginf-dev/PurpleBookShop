@@ -1,7 +1,9 @@
 # 📚 BookStore App
+ 
 
-فروشگاه کتاب بنفش یک پروژه فروشگاه کتاب کوچک است که با **ASP.NET Core MVC** (بک‌اند) و **HTML, CSS, JavaScript** (فرانت‌اند) پیاده‌سازی شده.  
-هدف این پروژه تمرین معماری جداگانه برای Frontend و Backend و نمایش توانایی‌های من در توسعه Full-Stack App است.  
+فروشگاه کتاب بنفش یک پروژه فروشگاه کتاب کوچک است که با **ASP.NET Core MVC** (بک‌اند) و **HTML, CSS, JavaScript** (فرانت‌اند) پیاده‌سازی شده.
+هدف اصلی من در این پروژه پیاده سازی بک اند با ASP.NET Core MVC بوده است تا مهارت خودم را در زمینه توسعه بک اند و داینامیک کردن سایت نمایش دهم.
+
 
 
 
@@ -23,7 +25,14 @@
 
 ## 📷 پیش‌نمایش
  
-![BookStore Screenshot](./screenshot.png)
+![Home Page](./Demo/index.png)
+![Search Page](./Demo/BookList.png)
+![About Page](./Demo/about.png)
+![Login Page](./Demo/register.png)
+![Checkout Page](./Demo/checkout.png)
+![UserOrders Page](./Demo/UserOrders.png)
+![Book Page](./Demo/Book.png)
+
 
 ---
 
@@ -43,5 +52,5 @@
 
 ##✨ نکته
 
-این پروژه همچنان در حال توسعه است.  
-هدف اصلی نمایش فرآیند یادگیری و توانایی در ساخت **Full-Stack Application** است.
+این پروژه همچنان در حال توسعه است. 
+ضمن اینکه توانایی پیاده سازی بخش HTML & CSS فرانت این پروژه را دارم اما برای نمایش فرآیند یادگیری و توانایی در پیاده سازی بخش بک اند سایت با **Asp .net core mvc** برای فرانت آن از سورس آماده استفاده کردم.
