@@ -23,7 +23,6 @@ namespace DataAccess.Model
 
         
         public ICollection<BasketItems> basketItems { get; set; }
-        // دوست دارم بدونم اینام ها چجوری هستن
-        //
+        
     }
 }
